@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Secure Login System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 style="text-align:center;">
+            🔒 Secure Login System
+        </h1>
+
+        <br>
+
+        <p style="text-align:center;">
+            Welcome to the Secure Login System.
+        </p>
+
+        <p style="text-align:center;">
+            Register a new account or login to continue.
+        </p>
+
+        <br>
+
+        <a href="{{ url_for('register') }}">
+            <button>
+                Register
+            </button>
+        </a>
+
+        <br>
+
+        <a href="{{ url_for('login') }}">
+            <button>
+                Login
+            </button>
+        </a>
+
+    </div>
+
+</body>
+
+</html>
